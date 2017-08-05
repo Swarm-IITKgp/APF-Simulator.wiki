@@ -15,6 +15,7 @@ Main challenge with this approach is the problem of local minima.
 
 ● Consider a circular Gaussian Function, having a bivariate normal distribution and equal standard deviation i.e. ![equation](http://www.sciweavers.org/tex2img.php?eq=%20%5Calpha%20%3D%20%20%20%5Calpha%20_%7Bx%7D%20%2B%20%5Calpha%20_%7By%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
 
+
 ![equation](http://www.sciweavers.org/tex2img.php?eq=%20f%28x%29%20%3D%201%2F2%20%20%5CPi%20%20%20%20%5Csigma%20%5E%7B2%7D%20e%5E%7B-%5B%20%28x-%20%20%5Cmu%20_%7Bx%7D%20%20%29%5E%7B2%7D%20%2B%20%20%28y-%20%20%5Cmu%20_%7By%7D%20%20%29%5E%7B2%7D%20%5D%2F2%20%20%5Csigma%20%5E%7B2%7D%20%7D%20%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
 
 
