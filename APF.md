@@ -29,11 +29,15 @@ Following in the above gaussian function:
 
 1. Exponent= 
 
+
 ![equation](http://www.sciweavers.org/tex2img.php?eq=%5B%20%28x-%20x_%7B1%7D%20%29%5E%7B2%7D%20%2B%20%28y-%20y_%7B1%7D%20%29%5E%7B2%7D%20%5D%2F2%20%20%5Csigma%20%5E%7B2%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+
 
 2. Amplitude = 
 
+
 ![equation](http://www.sciweavers.org/tex2img.php?eq=1%2F%20%5Csigma%202%20%5Csqrt%7B2%20%5CPi%20%20%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+
 
 And for the sink amplitude will be the negative of the above.
 
