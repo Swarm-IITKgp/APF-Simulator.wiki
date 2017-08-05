@@ -43,7 +43,9 @@ And for the sink amplitude will be the negative of the above.
 
 
 ● In the cases below , the image at the left depict the path of the bot , and the right one shows the map of the potential field generated using the gaussian function
+
 ● The green point represents the destination point in the left image
+
 ● Consider a map of size 500 x 500
 
 **Case 1**:
@@ -150,7 +152,7 @@ And for the sink amplitude will be the negative of the above.
 
 Following function is used for the obstacle repulsive potential instead of the gaussian:
 
-        ![equation](http://www.sciweavers.org/tex2img.php?eq=f%28x%29%20%3D%5Cbegin%7Bcases%7D%20%5Ceta%20min%28%20%281-1%2Fc%29%5E%7B2%7D%20%2C%20threshold%29%20%26%20c%3C%20%5Calpha%20%5C%5C%200%20%26%20c%3E%20%5Calpha%20%5Cend%7Bcases%7D%20%0A%0Awhere%2C%20c%20%3D%20%20%5Csqrt%7B%20%28x-%20x_%7B1%7D%20%29%5E%7B2%7D%2F%20a%5E%7B2%7D%20%2B%20%28y-%20y_%7B1%7D%20%29%5E%7B2%7D%2F%20b%5E%7B2%7D%20%20%7D%20%0A%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+![equation](http://www.sciweavers.org/tex2img.php?eq=f%28x%29%20%3D%5Cbegin%7Bcases%7D%20%5Ceta%20min%28%20%281-1%2Fc%29%5E%7B2%7D%20%2C%20threshold%29%20%26%20c%3C%20%5Calpha%20%5C%5C%200%20%26%20c%3E%20%5Calpha%20%5Cend%7Bcases%7D%20%0A%0Awhere%2C%20c%20%3D%20%20%5Csqrt%7B%20%28x-%20x_%7B1%7D%20%29%5E%7B2%7D%2F%20a%5E%7B2%7D%20%2B%20%28y-%20y_%7B1%7D%20%29%5E%7B2%7D%2F%20b%5E%7B2%7D%20%20%7D%20%0A%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
         and 
 ![equation](http://www.sciweavers.org/tex2img.php?eq=%20%5Calpha%20%2C%20%20%5Ceta%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0) , threshold are some arbitrary constants
 
