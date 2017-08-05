@@ -47,6 +47,7 @@ And for the sink amplitude will be the negative of the above.
 ● Consider a map of size 500 x 500
 
 **Case 1**:
+
 | POINT    | LOCATION | SIGMA VALUE |
 |----------|----------|-------------|
 | Obstacle | 200, 200 | 30          |
@@ -56,6 +57,7 @@ And for the sink amplitude will be the negative of the above.
 ![1](images/1.jpg)
 
 **Case 2**:
+
 | POINT    | LOCATION | SIGMA VALUE |
 |----------|----------|-------------|
 | Obstacle | 200, 200 | 50          |
