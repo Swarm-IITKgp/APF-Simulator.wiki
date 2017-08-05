@@ -195,6 +195,7 @@ Consider a = 100 ,b = 50
 ![9](images/9.jpg)
 
 **Case 2**: Two obstacles
+
 | POINT      | LOCATION |
 |------------|----------|
 | Obstacle 1 | 200, 150 |
@@ -205,6 +206,7 @@ Consider a = 100 ,b = 50
 ![10](images/10.jpg)
 
 **Case 3**:
+
 | POINT      | LOCATION |
 |------------|----------|
 | Obstacle 1 | 200, 100 |
