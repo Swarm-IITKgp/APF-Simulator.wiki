@@ -5,12 +5,16 @@ Main challenge with this approach is the problem of local minima.
 
 ### OUR APPROACH:
 
+
 >**1. Use of gaussian function for source , obstacles and destination**
+
 
 ###### GAUSSIAN FUNCTION:
 
 
+
 ● The idea is to generate peaks at the location of obstacles and sink at the goal by making use of the gaussian function. The gradient of which can be used such that the peaks serves a repulsive potential field near the obstacle which let the bot to move away from it. And the sink would serve as a attractive potential field at the goal which makes the bot to move towards the goal.
+
 
 
 ● Consider a circular Gaussian Function, having a bivariate normal distribution and equal standard deviation i.e.
@@ -18,7 +22,9 @@ Main challenge with this approach is the problem of local minima.
 
 ![](http://www.sciweavers.org/download/Tex2Img_1501994940.jpg)
 
+
 ● Let x1 , y1 be the coordinates of a point where source , obstacle or goal is located. To generate a gaussian surface considering any of the above as its centre, use the
+
 
 Following in the above gaussian function:
 
@@ -34,12 +40,15 @@ And for the sink amplitude will be the negative of the above.
 
 ● Following are some test cases performed using the above function:
 
+
 ### TEST CASES:
 
 
 ● In the cases below , the image at the left depict the path of the bot , and the right one shows the map of the potential field generated using the gaussian function
 
+
 ● The green point represents the destination point in the left image
+
 
 ● Consider a map of size 500 x 500
 
@@ -53,6 +62,7 @@ And for the sink amplitude will be the negative of the above.
 
 ![1](images/1.jpg)
 
+
 **Case 2**:
 
 | POINT    | LOCATION | SIGMA VALUE |
@@ -65,6 +75,7 @@ And for the sink amplitude will be the negative of the above.
 
 **Observation** : As sigma value of obstacle is increased, the path takes a bigger round near obstacle and then stops due to the absence of potential Gradient nearby
 
+
 **Case 3**: When obstacle is near to the initial point
 
 ![3](images/3.jpg)
@@ -72,8 +83,11 @@ And for the sink amplitude will be the negative of the above.
 **Observation**:
 
 1. The gaussian peak surface of source and obstacle merges with each other as they are close.
+
 2. As by the map, the lower gradient is at the back side of source , the bot moves away from the destination
+
 3. To reach the destination sigma of the destination point must be sufficiently larger.
+
 
 | POINT    | LOCATION | SIGMA VALUE |
 |----------|----------|-------------|
@@ -81,7 +95,10 @@ And for the sink amplitude will be the negative of the above.
 | Initial  | 150, 150 | 80          |
 | Final    | 400, 350 | 100         |
 
+
+
 >**2. Use of parabolic function for the goal instead of gaussian function**
+
 
 
 ● In search of better results , we switched to a parabolic attractive field function from the gaussian function for the goal point as given below:
@@ -95,6 +112,7 @@ And for the sink amplitude will be the negative of the above.
 
 ##### TEST CASES:
 
+
 **Case 1**:
 
 | POINT    | LOCATION | SIGMA VALUE |
@@ -104,6 +122,7 @@ And for the sink amplitude will be the negative of the above.
 | Final    | 400, 350 | 150         |
 
 ![4](images/4.jpg)
+
 
 **Case 2**: When obstacle is near to the source
 
@@ -131,6 +150,7 @@ And for the sink amplitude will be the negative of the above.
 ![6](images/6.jpg)
 **Observation**: Bot stops in between
 
+
 **Case 4**: On decreasing sigma of the obstacle in the above case
 
 | POINT      | LOCATION | SIGMA VALUE |
@@ -145,7 +165,10 @@ And for the sink amplitude will be the negative of the above.
 **Observation** : This time it works, bot gets a path to reach the goal
 
 
+
  >**3. Use of plateau function for the obstacles instead of gaussian** :
+
+
 
 Following function is used for the obstacle repulsive potential instead of the gaussian:
 
@@ -156,6 +179,7 @@ where, ![](http://www.sciweavers.org/download/Tex2Img_1501996282.jpg),
 
 
 ##### TEST CASES:
+
 
 **Case 1**:
 
@@ -172,15 +196,21 @@ where, ![](http://www.sciweavers.org/download/Tex2Img_1501996282.jpg),
 
 ![8](images/8.jpg)
 
+
 >**4. Remove any repulsive potential field for the source**:
+
 
 As we have considered a parabolic function for the goal point the bot automatically moves away from the source.
 
+
 >**5. Ignore consideration of sigma for any point**
+
 
 >**6. Use of a filter waypoint function to make the path smooth :**
 
+
 The code first find the appropriate path then this filter waypoint function ,by the use of a list , takes the consecutive three points successively. And check the gradient at the mid-point of the first and third point, if it is less than the gradient of the second point, the second point is changed by the mid point. In this way, the function iteratively check for the points until the path becomes smooth.
+
 
 ##### TEST CASES:
 
@@ -196,6 +226,7 @@ Consider a = 100 ,b = 50
 
 ![9](images/9.jpg)
 
+
 **Case 2**: Two obstacles
 
 | POINT      | LOCATION |
@@ -207,6 +238,7 @@ Consider a = 100 ,b = 50
 
 ![10](images/10.jpg)
 
+
 **Case 3**:
 
 | POINT      | LOCATION |
@@ -217,6 +249,7 @@ Consider a = 100 ,b = 50
 | Final      | 400, 350 |
 
 ![11](images/11.jpg)
+
 
 **Case 4**: Three obstacles
 
@@ -231,6 +264,7 @@ Consider a = 100 ,b = 50
 ![12](images/12.jpg)
 
 **Observation**: Failed to find a path, when the goal is present at the back of the obstacle
+
 
 **Case 5**:
 
