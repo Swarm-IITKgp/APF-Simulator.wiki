@@ -18,21 +18,17 @@ Main challenge with this approach is the problem of local minima.
 
 ![](http://www.sciweavers.org/download/Tex2Img_1501994090.jpg)
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=f%28x%2Cy%29%20%3D%201%2F2%20%5CPi%20%20%20%5Csigma%20%5E%7B2%7D%20e%5E%7B-%5B%20%28x-%20%20%5Cmu%20_%7Bx%7D%20%29%5E%7B2%7D%20%20%2B%20%28y-%20%20%5Cmu%20_%7By%7D%20%29%5E%7B2%7D%5D%2F2%20%20%5Csigma%20%5E%7B2%7D%20%7D%20%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
-
-
+![](http://www.sciweavers.org/download/Tex2Img_1501994940.jpg)
 
 ● Let x1 , y1 be the coordinates of a point where source , obstacle or goal is located. To generate a gaussian surface considering any of the above as its centre, use the
 
 Following in the above gaussian function:
 
 1. Exponent= 
-
-![equation](http://www.sciweavers.org/tex2img.php?eq=%5B%20%28x-%20x_%7B1%7D%20%29%5E%7B2%7D%20%2B%20%28y-%20y_%7B1%7D%20%29%5E%7B2%7D%20%5D%2F2%20%20%5Csigma%20%5E%7B2%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+![](http://www.sciweavers.org/download/Tex2Img_1501995144.jpg)
 
 2. Amplitude = 
-
-![equation](http://www.sciweavers.org/tex2img.php?eq=1%2F%282%20%5Csigma%20%20%5Csqrt%7B2%20%5CPi%20%7D%20%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+![](http://www.sciweavers.org/download/Tex2Img_1501995338.jpg)
 
 
 And for the sink amplitude will be the negative of the above.
