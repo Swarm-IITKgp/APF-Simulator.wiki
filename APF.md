@@ -12,7 +12,7 @@ Main challenge with this approach is the problem of local minima.
 ###### GAUSSIAN FUNCTION:
 
 
-$~$
+
 ● The idea is to generate peaks at the location of obstacles and sink at the goal by making use of the gaussian function. The gradient of which can be used such that the peaks serves a repulsive potential field near the obstacle which let the bot to move away from it. And the sink would serve as a attractive potential field at the goal which makes the bot to move towards the goal.
 
 
