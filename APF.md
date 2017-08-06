@@ -88,6 +88,7 @@ And for the sink amplitude will be the negative of the above.
             
 
  ● Here the net potential field is the sum of the gaussian function for obstacles and source and the parabolic function for goal
+
 ![](http://www.sciweavers.org/download/Tex2Img_1501995636.jpg)
 
 ![](http://www.sciweavers.org/download/Tex2Img_1501995913.jpg)
@@ -147,8 +148,11 @@ And for the sink amplitude will be the negative of the above.
  >**3. Use of plateau function for the obstacles instead of gaussian** :
 
 Following function is used for the obstacle repulsive potential instead of the gaussian:
+
 ![](http://www.sciweavers.org/download/Tex2Img_1501996051.jpg)
-where, ![](http://www.sciweavers.org/download/Tex2Img_1501996282.jpg), ![](http://www.sciweavers.org/download/Tex2Img_1501996346.jpg) and threshold are arbitrary constants
+
+where, ![](http://www.sciweavers.org/download/Tex2Img_1501996282.jpg), 
+![](http://www.sciweavers.org/download/Tex2Img_1501996346.jpg) and threshold are arbitrary constants
 
 
 ##### TEST CASES:
