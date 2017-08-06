@@ -13,9 +13,7 @@ Main challenge with this approach is the problem of local minima.
 ● The idea is to generate peaks at the location of obstacles and sink at the goal by making use of the gaussian function. The gradient of which can be used such that the peaks serves a repulsive potential field near the obstacle which let the bot to move away from it. And the sink would serve as a attractive potential field at the goal which makes the bot to move towards the goal.
 
 
-● Consider a circular Gaussian Function, having a bivariate normal distribution and equal standard deviation i.e. 
-
-
+● Consider a circular Gaussian Function, having a bivariate normal distribution and equal standard deviation i.e.
 ![](http://www.sciweavers.org/download/Tex2Img_1501994090.jpg)
 
 ![](http://www.sciweavers.org/download/Tex2Img_1501994940.jpg)
@@ -88,10 +86,11 @@ And for the sink amplitude will be the negative of the above.
 
 ● In search of better results , we switched to a parabolic attractive field function from the gaussian function for the goal point as given below:
             
-![equation](http://www.sciweavers.org/tex2img.php?eq=D%20%3D%20%20%5Csqrt%7B%20%28x-%20x_%7B1%7D%20%29%5E%7B2%7D%20%20%2B%20%28y-%20y_%7B1%7D%20%29%5E%7B2%7D%7D%20%0A%0Af%28x%29%20%3D%5Cbegin%7Bcases%7D%5Ceta%20%28tD%20-%200.5%20t%5E%7B2%7D%20%29%20%26%20D%3Et%5C%5C%20%5Ceta%20%280.5%20D%5E%7B2%7D%20%29%20%26%20D%3Ct%5Cend%7Bcases%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
-
 
  ● Here the net potential field is the sum of the gaussian function for obstacles and source and the parabolic function for goal
+![](http://www.sciweavers.org/download/Tex2Img_1501995636.jpg)
+
+![](http://www.sciweavers.org/download/Tex2Img_1501995913.jpg)
 
 ##### TEST CASES:
 
@@ -148,10 +147,8 @@ And for the sink amplitude will be the negative of the above.
  >**3. Use of plateau function for the obstacles instead of gaussian** :
 
 Following function is used for the obstacle repulsive potential instead of the gaussian:
-
-![equation](http://www.sciweavers.org/tex2img.php?eq=f%28x%29%20%3D%5Cbegin%7Bcases%7D%20%5Ceta%20min%28%20%281-1%2Fc%29%5E%7B2%7D%20%2C%20threshold%29%20%26%20c%3C%20%5Calpha%20%5C%5C%200%20%26%20c%3E%20%5Calpha%20%5Cend%7Bcases%7D%20%0A%0Awhere%2C%20c%20%3D%20%20%5Csqrt%7B%20%28x-%20x_%7B1%7D%20%29%5E%7B2%7D%2F%20a%5E%7B2%7D%20%2B%20%28y-%20y_%7B1%7D%20%29%5E%7B2%7D%2F%20b%5E%7B2%7D%20%20%7D%20%0A%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
-        and 
-![equation](http://www.sciweavers.org/tex2img.php?eq=%20%5Calpha%20%2C%20%20%5Ceta%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0) , threshold are some arbitrary constants
+![](http://www.sciweavers.org/download/Tex2Img_1501996051.jpg)
+where, ![](http://www.sciweavers.org/download/Tex2Img_1501996282.jpg), ![](http://www.sciweavers.org/download/Tex2Img_1501996346.jpg) and threshold are arbitrary constants
 
 
 ##### TEST CASES:
